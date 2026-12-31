@@ -19,7 +19,7 @@ This project  is a web application that displays a students information,educatio
 
 ## Modules
 - home
-- login
+- login-student login functionally
 - dashboard
 - skills
 - education
